@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  font-family: sans-serif;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 149px;
+}
+.link {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.link a {
+  text-decoration: none;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  color: #525252;
+}
+.link a:hover {
+  color: black;
+}
+.btn button {
+  padding: 11px 38px;
+  border-radius: 100px;
+  padding-top: 14px;
+  padding-right: 25px;
+  padding-bottom: 14px;
+  padding-left: 25px;
+  border-width: 1px;
+}
+.btn-1 {
+  border: 1px solid #ffd67e;
+  background: none;
+}
+.btn-2 {
+  background-color: #ffd67e;
+  border: none;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 49px;
+}
+.car-2 h1 {
+  font-style: Regular;
+  font-size: font/size/6xl;
+  line-height: 150%;
+  letter-spacing: font/letter-spacing/normal;
+}
+.car-2 p {
+  font-style: Medium;
+  font-size: 15px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-transform: capitalize;
+}
+.car {
+  text-align: center;
+  margin-top: 50px;
+}
+.car-2 {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 27px;
+}
+.car-2 button {
+  padding: 14px 25px;
+  border-radius: 100px;
+  border-width: 1px;
+  padding: 10px;
+  border: 1px solid var(--color-neutral-300, #d4d4d4);
+}
+header {
+  background-color: #fff9ed;
+}
+.container-20 {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+.xar-1 img {
+  width: 320px;
+  height: 510px;
+}
+.xar-2 img {
+  width: 500px;
+}
+.xar-3 img {
+  width: 320px;
+  height: 510px;
+}
+.xar-4 img {
+  width: 320px;
+  height: 510px;
+}
+.car-3 {
+  text-align: center;
+  margin-top: 80px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.car-3 button {
+  width: 176px;
+  height: 47px;
+  border-radius: 100px;
+  padding: 10px;
+  background: var(--Secondary, #fff5de);
+  border: none;
+}
+footer {
+  width: 100%;
+  height: 440px;
+  background-color: black;
+  margin-top: 190px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 130px 100px;
+}
+.car-30 h1 {
+  font-style: Regular;
+  font-size: 45px;
+  line-height: 150%;
+  color: white;
+}
+.car-30 span {
+background: linear-gradient(90deg, #FFD67E 0%, #2C271E 64.81%);
+background-clip: text;
+color: transparent;
+}
+.car-31 h3 {
+  color: #ffd67e;
+}
+.car-32 h2 {
+  color: #ffd67e;
+}
+.car-32 input {
+  width: 272px;
+  height: 51px;
+  border-radius: 100px;
+  padding-top: 22px;
+  padding-right: 194px;
+  padding-bottom: 22px;
+  padding-left: 44px;
+  border-width: 1px;
+}
+.car-32 button {
+  width: 156px;
+  height: 59px;
+  border-radius: 91.33px;
+  padding-top: 9px;
+  padding-right: 21px;
+  padding-bottom: 9px;
+  padding-left: 21px;
+  background:  #ffd67e;
+}
